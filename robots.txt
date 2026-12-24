@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://433525.github.io/qinghe-services/sitemap.xml
